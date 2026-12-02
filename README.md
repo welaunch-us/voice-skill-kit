@@ -6,11 +6,25 @@ You install one skill, **Voice Builder**. It reads someone's call transcripts an
 
 ## How It Works
 
-1. **Collect** a few months of the person's words: call transcripts with only their lines, plus a handful of emails or posts they wrote.
+1. **Collect** a few months of the person's own words (see [Best Sources](#best-sources)).
 2. **Build.** Ask Claude: "Use Voice Builder to build a voice for [name]," and upload the files. It works in batches, keeps only habits that recur, and asks the person to confirm the draft.
 3. **Upload** the personal skill zip it produces: Claude > Customize > Skills > + > Create skill > Upload a skill. Keep the zip and VOICE.md; updates start from them.
 4. **Use it.** The person asks for drafts as usual. The skill loads when the request fits.
 5. **Update.** Every so often, give Voice Builder the current VOICE.md, a few drafts and what was actually sent. It proposes rules from repeated edits, adds the ones the person confirms, and repackages. Remove the old skill, then upload the new zip.
+
+## Best Sources
+
+Aim for a mix: spoken sources show how someone thinks and explains, written ones show how their writing reads.
+
+| Source | Why it helps | Tip |
+|---|---|---|
+| Meeting and call transcripts | How they explain, argue and react, in volume | Keep only their lines; most notetakers (Zoom, Teams, Google Meet, HubSpot) label speakers |
+| Sent emails | Their real written rhythm: length, openers, sign-offs | Use emails they wrote themselves, not templates or forwards |
+| Chat messages (Slack, Teams) | Their short, casual register | A few weeks is plenty |
+| LinkedIn posts, articles, bylines | Their public voice and opinions | Use only what they wrote, not ghostwritten pieces |
+| Talks, podcasts, webinars | How they tell stories to an audience | Transcribe them and keep only their lines |
+
+A few months of transcripts plus 10 to 20 written pieces is a strong start. Remove anything confidential before uploading.
 
 ## Install
 

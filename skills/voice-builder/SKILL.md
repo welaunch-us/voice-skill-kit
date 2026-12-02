@@ -17,7 +17,7 @@ Work in one of three modes. Pick the mode from what the user asks; ask only if i
 
 ## Build
 
-1. **Collect.** Ask for the person's name and their source material: call transcripts with only their lines, plus a handful of things they wrote. More than about 20 files: work in batches of about 10 and keep notes from each batch.
+1. **Collect.** Ask for the person's name and their source material. Best mix: meeting or call transcripts with only their lines, sent emails, chat messages, and posts or articles they wrote themselves (not templates, forwards or ghostwritten pieces). More than about 20 files: work in batches of about 10 and keep notes from each batch.
 2. **Extract.** Follow `references/extract.md`. Record only patterns that recur across sources or that the person confirms, each with a short quote. Transcripts tell you what they think and how they explain; written pieces tell you how they write.
 3. **Draft the voice file.** Fill `references/voice-template.md` and save it as `VOICE.md`. Two to three pages. Also save three to five full passages they said or wrote, private details removed, as `EXAMPLES.md`. No adjectives without an observable behavior behind them.
 4. **Strip private details.** Remove client names, deal details, numbers and anything confidential from every quote. Keep the phrasing, drop the specifics.
