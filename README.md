@@ -18,7 +18,7 @@ Aim for a mix: spoken sources show how someone thinks and explains, written ones
 
 | Source | Why it helps | Tip |
 |---|---|---|
-| Meeting and call transcripts | How they explain, argue and react, in volume | Keep only their lines; most notetakers (Zoom, Teams, Google Meet, HubSpot) label speakers |
+| Meeting and call transcripts | How they explain, argue and react, in volume | Keep only their lines; notetakers like Zoom, Teams, Google Meet and HubSpot usually label speakers |
 | Sent emails | Their real written rhythm: length, openers, sign-offs | Use emails they wrote themselves, not templates or forwards |
 | Chat messages (Slack, Teams) | Their short, casual register | A few weeks is plenty |
 | LinkedIn posts, articles, bylines | Their public voice and opinions | Use only what they wrote, not ghostwritten pieces |
