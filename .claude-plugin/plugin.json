@@ -2,8 +2,17 @@
   "name": "voice-skill-kit",
   "version": "0.1.0",
   "description": "Build a Claude skill that writes in a specific person's voice, from their own words.",
-  "author": { "name": "WeLaunch", "url": "https://welaunch.us" },
+  "author": {
+    "name": "WeLaunch",
+    "url": "https://welaunch.us"
+  },
   "repository": "https://github.com/welaunch-us/voice-skill-kit",
   "license": "MIT",
-  "keywords": ["voice", "writing", "skills", "brand voice"]
+  "keywords": [
+    "voice",
+    "writing",
+    "skills",
+    "brand voice"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
