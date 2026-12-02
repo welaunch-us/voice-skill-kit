@@ -1,0 +1,15 @@
+{
+  "name": "voice-skill-kit",
+  "description": "Build a Claude skill that writes in a specific person's voice.",
+  "owner": {
+    "name": "WeLaunch",
+    "url": "https://welaunch.us"
+  },
+  "plugins": [
+    {
+      "name": "voice-skill-kit",
+      "source": "./",
+      "description": "Build a Claude skill that writes in a specific person's voice, from their own words."
+    }
+  ]
+}
